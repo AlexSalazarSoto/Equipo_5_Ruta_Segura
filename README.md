@@ -52,4 +52,7 @@
 - Las velocidades de planificación son fijas según el protocolo y no incorporan tráfico en tiempo real ni bloqueos dinámicos de vías.
 - Las referencias populares que no figuran como puntos seguros dependen del diccionario local de mitigación.
 - La lectura manuscrita puede verse afectada por caligrafía muy borrosa, requiriendo confirmación del brigadista cuando faltan datos (como teléfonos).
+
+##LINK DEl VIDEO 
+https://ugye-my.sharepoint.com/:f:/r/personal/alex_salazars_ug_edu_ec/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Falex%5Fsalazars%5Fug%5Fedu%5Fec%2FDocuments%2Fsemillero%20netlife&share=cgrDQ0y1U8BiR4ua2%5Fw6wKryEgUDobNTgdwZhvM1yUpbgh5xyQ
   
